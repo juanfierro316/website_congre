@@ -1,0 +1,177 @@
+{
+    "design_system": {
+        "overall_style": {
+            "theme": "dark_mode",
+            "aesthetic": "modern_minimal_church_media",
+            "visual_tone": [
+                "clean",
+                "high-contrast",
+                "cinematic",
+                "content-first"
+            ],
+            "spacing": {
+                "global_padding": 24,
+                "section_spacing": 56,
+                "component_spacing": 20
+            },
+            "corner_radius": {
+                "small": 6,
+                "medium": 12,
+                "large": 20
+            },
+            "shadows": {
+                "card_shadow": "soft, subtle elevation",
+                "overlay": "dark gradient overlays on hero images"
+            }
+        },
+        "typography": {
+            "font_family": "modern_sans_serif",
+            "scale": {
+                "hero_title": {
+                    "size": 40,
+                    "weight": "bold",
+                    "tracking": -1
+                },
+                "section_title": {
+                    "size": 28,
+                    "weight": "semibold"
+                },
+                "card_title": {
+                    "size": 20,
+                    "weight": "semibold"
+                },
+                "body": {
+                    "size": 16,
+                    "weight": "regular"
+                },
+                "small_label": {
+                    "size": 14,
+                    "weight": "medium",
+                    "uppercase": true
+                }
+            },
+            "color_usage": {
+                "primary_text": "white",
+                "secondary_text": "light_gray",
+                "accent": "#00D2C6 (example teal accent line)"
+            }
+        },
+        "color_palette": {
+            "background": {
+                "main": "#0E0E0E",
+                "surface": "#181818",
+                "overlay_gradient": "black 40–70% transparency"
+            },
+            "text": {
+                "primary": "#FFFFFF",
+                "secondary": "#CCCCCC"
+            },
+            "accents": {
+                "highlight": "teal_or_cyan_accent",
+                "buttons": "white text on dark surface"
+            }
+        },
+        "layout_structure": {
+            "navigation": {
+                "type": "top_nav",
+                "alignment": "center_horizontal",
+                "elements": [
+                    "logo_left",
+                    "nav_links_center",
+                    "profile_or_settings_right"
+                ],
+                "nav_style": "transparent_over_hero"
+            },
+            "hero_section": {
+                "height_ratio": "tall (60–70% viewport)",
+                "background": "full_bleed_image",
+                "overlay": "dark_gradient_bottom",
+                "content_alignment": "left",
+                "elements": [
+                    "latest_message_label",
+                    "main_title",
+                    "description",
+                    "metadata_tags",
+                    "primary_button"
+                ]
+            },
+            "content_sections": [
+                {
+                    "name": "Recent Messages Carousel",
+                    "layout": "horizontal_cards_carousel",
+                    "card_aspect_ratio": "16:9",
+                    "card_elements": [
+                        "thumbnail_image",
+                        "play_icon_overlay",
+                        "title",
+                        "date_or_metadata"
+                    ]
+                },
+                {
+                    "name": "Message Browser",
+                    "layout": "centered_list_section",
+                    "button_style": "rounded_outline"
+                },
+                {
+                    "name": "Current Series",
+                    "layout": "two_column",
+                    "left": "series_cover_image",
+                    "right": "episode_list_vertical",
+                    "episode_item": {
+                        "structure": [
+                            "episode_number",
+                            "title",
+                            "speaker_name"
+                        ]
+                    }
+                },
+                {
+                    "name": "Previous Series Grid",
+                    "layout": "3_column_grid",
+                    "card_style": "image_with_title_overlay",
+                    "hover_effect": "slight_zoom"
+                }
+            ]
+        },
+        "components": {
+            "buttons": {
+                "primary": {
+                    "shape": "pill",
+                    "background": "transparent_or_dark_surface",
+                    "border": "1px solid white",
+                    "text_color": "white"
+                }
+            },
+            "tags": {
+                "style": "small_pill",
+                "background": "dark_surface_raised"
+            },
+            "cards": {
+                "message_card": {
+                    "aspect_ratio": "16:9",
+                    "radius": 12,
+                    "image_overlay": "top_indicator_or_play_icon"
+                },
+                "series_card": {
+                    "aspect_ratio": "wider_banner",
+                    "hover_animation": "slight_zoom_and_lighten"
+                }
+            }
+        },
+        "motion_and_interactions": {
+            "transitions": {
+                "images": "smooth_fade_in",
+                "cards": "scale_1.03_on_hover",
+                "buttons": "opacity_change_on_hover"
+            },
+            "carousel": {
+                "pagination": "dot_indicator_below",
+                "scroll": "snap_to_card"
+            }
+        },
+        "iconography": {
+            "play_button": "minimal_triangle_icon",
+            "navigation_icons": "thin_line_icons"
+        }
+    }
+}
